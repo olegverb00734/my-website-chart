@@ -150,7 +150,7 @@ volumeMounts:
 volumes:
   - name: html-volume
     configMap:
-      name: my-website-helm-my-website-chart
+      name: my-website-chart-html
       
 nodeSelector: {}
 
