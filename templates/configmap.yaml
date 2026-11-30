@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-    name: my-website-chart-html
+    name: my-html-config
 data:
   index.html: |
     <!DOCTYPE html>
