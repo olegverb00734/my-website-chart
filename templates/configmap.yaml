@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-    name: my-website-helm
+    name: my-website-helm-my-website-chart
 data:
   index.html: |
     <!DOCTYPE html>
