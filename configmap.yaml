@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+    name: my-website-chart-html
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title>Мой K8s Проект</title>
+        <style>
+            body { background-color: #1e1e2e; color: #cdd6f4; font-family: sans-serif; text-align: center; padding-top: 50px; }
+            h1 { color: #89b4fa; }
+            .box { background: #313244; padding: 20px; border-radius: 10px; display: inline-block; }
+        </style>
+    </head>
+    <body>
+        <div class="box">
+            <h1>Привет из Helm! 🚀</h1>
+            <p>Этот сайт развернут через Helm-чарт.</p>
+        </div>
+    </body>
+    </html>
