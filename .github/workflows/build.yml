@@ -29,4 +29,4 @@ jobs:
         context: .
         push: true
         # Имя образа: ghcr.io/твой_ник/название_репо:тег
-        tags: ghcr.io/${{ github.repository }}:v2
+        tags: ghcr.io/${{ github.repository }}:v1
