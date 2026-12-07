@@ -17,7 +17,7 @@ data:
     </head>
     <body>
         <div class="box">
-            <h1>Привет из Helm! проверка CD 🚀</h1>
+            <h1>Привет из Helm! проверка CD изменения в файле configmap.yaml 🚀</h1>
             <p>Этот сайт развернут через Helm-чарт.</p>
         </div>
     </body>
