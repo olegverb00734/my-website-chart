@@ -1,4 +1,4 @@
-apiVersion: v1
+apiVersion: v2
 kind: ConfigMap
 metadata:
     name: my-html-config
@@ -17,7 +17,7 @@ data:
     </head>
     <body>
         <div class="box">
-            <h1>Привет из Helm! 🚀</h1>
+            <h1>Привет из Helm! проверка CD 🚀</h1>
             <p>Этот сайт развернут через Helm-чарт.</p>
         </div>
     </body>
